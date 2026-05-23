@@ -1,0 +1,11 @@
+database:
+  host: localhost
+  port: 3306
+  user: root
+  password: "iop789789"
+  dbname: weibo
+  charset: utf8mb4
+  max_idle_conns: 10
+  max_open_conns: 100
+  conn_max_lifetime: 3600
+jwt_secret: "your-super-secret-jwt-key-change-it-in-production"
